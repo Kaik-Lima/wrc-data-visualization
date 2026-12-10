@@ -153,6 +153,17 @@ Excel para a base de dados; Python para análises e exportação dos gráficos e
 
 ## Conclusões individuais
 
+Uma das primeiras dificuldades que encontrei foi perceber os limites da base inicial. Os registros dos campeões permitiam analisar a distribuição dos títulos, mas vi a oportunidade de aprofundar a exploração com informações sobre os demais pilotos. Por isso, ampliei a coleta com as classificações gerais das temporadas. Essa etapa também exigiu conferir duplicatas, valores ausentes e diferenças de cobertura entre os anos.
+
+Outra dificuldade foi escolher gráficos que respondessem às perguntas de forma clara. Procurei aplicar os princípios apresentados nas aulas e construir visualizações simples, que pudessem ser compreendidas por pessoas com diferentes níveis de familiaridade com gráficos. Uma escolha importante foi a janela móvel de dez temporadas, que permitiu acompanhar as mudanças na diversidade de campeões sem dividir a história em períodos fixos.
+
+Durante a elaboração das visualizações, precisei rever títulos, cores, fontes e explicações dos eixos. A ajuda da IA tornou esses ajustes menos trabalhosos e facilitou a comparação entre alternativas. Algumas escolhas faziam sentido durante a análise, mas exigiam explicações demais para quem estava vendo o gráfico pela primeira vez. Esse processo me ajudou a compreender que a apresentação também faz parte do trabalho analítico.
+
+Também aprendi a ter mais cuidado com as conclusões. A presença frequente de uma marca ou nacionalidade entre os campeões despertou novas perguntas, mas afirmar que esses fatores aumentam a chance de vitória exigiria considerar outras condições. Foi necessário distinguir o que a base mostrava daquilo que ainda precisaria ser investigado.
+
+O projeto contribuiu para meu desenvolvimento na pós-graduação do Mackenzie ao aproximar a exploração dos dados da preocupação com a comunicação dos resultados. Agradeço ao professor Marcelo pela orientação e pelas aulas, que me ajudaram a avaliar as visualizações com mais critério e a pensar na compreensão de quem vai lê-las.
+
+
 ## Créditos e agradecimentos
 
 **Instituição:** Universidade Presbiteriana Mackenzie  
