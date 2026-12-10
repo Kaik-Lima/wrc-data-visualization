@@ -37,7 +37,7 @@ As análises que dependem da classificação geral completa consideram as 48 tem
 ## Resposta à pergunta 1 - Concentração de títulos e diversidade nas primeiras posições
 
 ### Metodologia
-Utilizei duas medidas complementares:
+Foram utilizadas duas medidas complementares:
 
 - **Diversidade de campeões:** quantidade de pilotos diferentes que conquistaram títulos nas dez temporadas mais recentes. Cada piloto é contado uma única vez, mesmo que tenha vencido vários títulos.
 - **Permanência no top 5:** percentual de pilotos que terminaram entre os cinco primeiros e também estavam nesse grupo na temporada anterior.
@@ -45,7 +45,7 @@ Utilizei duas medidas complementares:
 
 #### Visualização 1 — Diversidade de campeões ao longo do tempo
 
-Para cada ano, considerei a temporada indicada e as nove anteriores. Assim, o ponto de 1986 representa 1977–1986; o de 1987 representa 1978–1987, e assim por diante.
+Para cada ano, podemos considerar a temporada indicada e as nove anteriores. Assim, o ponto de 1986 representa 1977–1986; o de 1987 representa 1978–1987, e assim por diante.
 
 <p align="center">
   <img src="images/wrc_concentracao_vencedores.svg" alt="Concentração de títulos">
@@ -54,7 +54,7 @@ Para cada ano, considerei a temporada indicada e as nove anteriores. Assim, o po
 Valores menores indicam títulos divididos entre menos pilotos; valores maiores indicam maior diversidade de campeões.
 
 
-#### Visualização 2 — Permanência dos pilotos no top 5
+#### Visualização 2 — Permanência dos pilotos no TOP 5
 
 A permanência é calculada por:
 
@@ -84,4 +84,14 @@ Isso significa que **quatro pilotos permaneceram e um entrou no grupo**. A ordem
 
 ### Interpretação conjunta
 
-As duas visualizações permitem investigar se a redução da diversidade de campeões coincidiu com maior permanência dos mesmos pilotos nas primeiras posições. Esses comportamentos serão comparados sem assumir que a repetição de campeões, isoladamente, representa menor equilíbrio nas disputas.
+A diversidade de campeões caiu de nove pilotos na janela de 1977–1986 para dois na janela de 2003–2012. O indicador permaneceu em dois até a janela encerrada em 2018 e voltou a subir, chegando a cinco em 2017–2026. Mesmo quando apenas dois pilotos dividiam os títulos nas janelas de dez temporadas, a composição do top 5 variava de um ano para outro. Em 2013, por exemplo, apenas dois dos cinco primeiros colocados de 2012 permaneceram no grupo.
+
+## Resposta à pergunta 2 - Fabricantes e nacionalidades entre os campeões e fabricantes no TOP 5
+
+### Metodologia
+
+Para analisar os campeões, é viável manter a janela móvel de dez temporadas utilizada anteriormente. Em cada janela, deve-se contar quantos fabricantes e quantas nacionalidades estiveram associados aos pilotos campeões. Cada fabricante e cada nacionalidade foram contados uma única vez por janela.
+
+Para analisar o top 5, foi considerado os carros utilizados pelos cinco primeiros colocados de cada temporada com classificação completa. Quando um piloto competiu por mais de um fabricante no mesmo ano, foi incluído todas as marcas registradas para ele. Por esse critério, cinco pilotos podem representar mais de cinco fabricantes.
+
+#### Visualização 1 — Fabricantes X Nacionalidade
