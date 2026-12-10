@@ -82,7 +82,7 @@ Isso significa que **quatro pilotos permaneceram e um entrou no grupo**. A ordem
   <img src="images/wrc_permanencia_top5.png" alt="Permanência dos top 5">
 </p>
 
-### Interpretação conjunta
+### Interpretação
 
 A diversidade de campeões caiu de nove pilotos na janela de 1977–1986 para dois na janela de 2003–2012. O indicador permaneceu em dois até a janela encerrada em 2018 e voltou a subir, chegando a cinco em 2017–2026. Mesmo quando apenas dois pilotos dividiam os títulos nas janelas de dez temporadas, a composição do top 5 variava de um ano para outro. Em 2013, por exemplo, apenas dois dos cinco primeiros colocados de 2012 permaneceram no grupo.
 
@@ -90,8 +90,41 @@ A diversidade de campeões caiu de nove pilotos na janela de 1977–1986 para do
 
 ### Metodologia
 
-Para analisar os campeões, é viável manter a janela móvel de dez temporadas utilizada anteriormente. Em cada janela, deve-se contar quantos fabricantes e quantas nacionalidades estiveram associados aos pilotos campeões. Cada fabricante e cada nacionalidade foram contados uma única vez por janela.
+Entre os campeões, a análise conta quantas marcas de carros e quantas nacionalidades aparecem a cada dez temporadas. A contagem avança um ano por vez. Assim, o ponto de 1986 representa as temporadas de 1977 a 1986, e o de 1987 representa as de 1978 a 1987. Cada marca e cada nacionalidade contam apenas uma vez por intervalo, mesmo que apareçam em vários títulos.
 
-Para analisar o top 5, foi considerado os carros utilizados pelos cinco primeiros colocados de cada temporada com classificação completa. Quando um piloto competiu por mais de um fabricante no mesmo ano, foi incluído todas as marcas registradas para ele. Por esse critério, cinco pilotos podem representar mais de cinco fabricantes.
+Para o top 5, a comparação é anual e considera as 48 temporadas com classificação completa. Em cada temporada, a análise conta as marcas dos carros utilizados pelos cinco primeiros colocados. Se dois pilotos correram pela mesma marca, ela conta uma vez. Se um piloto utilizou carros de duas marcas ao longo do ano, ambas entram na contagem. Por isso, o total pode passar de cinco marcas.
 
-#### Visualização 1 — Fabricantes X Nacionalidade
+### Visualização 1 — Quantas marcas e nacionalidades aparecem entre os campeões?
+
+<p align="center">
+  <img src="images/wrc_diversidade_fabricantes_nacionalidades.svg" alt="Marcas dos carros e nacionalidades dos pilotos campeões">
+</p>
+
+A linha contínua mostra o número de marcas. A linha tracejada mostra o número de nacionalidades. A tabela destaca três pontos do gráfico.
+
+| Temporadas | Marcas dos carros dos campeões | Nacionalidades dos campeões |
+|---|---:|---:|
+| 1977–1986 | 6 | 4 |
+| 2007–2016 | 2 | 1 |
+| 2017–2026 | 3 | 5 |
+
+Entre 2007 e 2016, todos os títulos ficaram com dois pilotos franceses, Sébastien Loeb e Sébastien Ogier. Por isso, aparece apenas uma nacionalidade, embora os campeões tenham utilizado carros de duas marcas: Citroën e Volkswagen.
+
+Entre 2017 e 2026, cinco nacionalidades voltaram a aparecer entre os campeões. Nesse mesmo intervalo, os carros dos vencedores representaram três marcas, e pilotos da Toyota conquistaram sete dos dez títulos.
+
+
+### Visualização 2 — Quantas marcas aparecem entre os cinco primeiros?
+
+<p align="center">
+  <img src="images/wrc_fabricantes_top5.svg" alt="Fabricantes representados pelos TOP 5">
+</p>
+
+Cada coluna representa uma temporada. Em 1981 e 1982, os pilotos que terminaram entre os cinco primeiros utilizaram carros de sete marcas diferentes em cada ano. Foi a maior variedade registrada na base.
+
+Em 2026, o top 5 reuniu duas marcas: quatro pilotos competiram pela Toyota e um pela Hyundai.
+
+### Interpretação
+
+A diversidade de marcas e a de nacionalidades seguiram caminhos diferentes. Da primeira para a última janela de dez temporadas, o número de marcas entre os campeões caiu de seis para três, enquanto o de nacionalidades passou de quatro para cinco. Assim, no intervalo mais recente, pilotos de mais países conquistaram títulos com carros de menos fabricantes.
+
+A classificação de 2026 mostra como essa concentração também apareceu entre os primeiros colocados: além de estar associada a sete dos dez títulos mais recentes, a Toyota esteve presente em quatro das cinco primeiras posições naquela temporada.
