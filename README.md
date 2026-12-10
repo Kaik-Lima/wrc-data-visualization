@@ -136,7 +136,7 @@ A diversidade de pilotos voltou a crescer nas temporadas mais recentes, mas os t
 
 Na comparação entre o início e o fim da série, os títulos ficaram distribuídos entre menos pilotos e fabricantes. Essa mudança ocorreu em fases. Entre 1977 e 1986, nove pilotos venceram com carros de seis marcas. Entre 2007 e 2016, apenas dois pilotos e duas marcas dividiram os dez títulos. Na última janela, de 2017 a 2026, a diversidade voltou a crescer, chegando a cinco pilotos e três marcas.
 
-A Toyota se destacou com diferentes pilotos. Entre 2017 e 2026, quatro pilotos conquistaram títulos com carros da marca: Ott Tänak, Sébastien Ogier, Kalle Rovanperä e Elfyn Evans. Isso mostra que o sucesso da Toyota se repetiu com diferentes campeões.
+A Toyota se destacou com diferentes pilotos. Entre 2019 e 2026, quatro pilotos conquistaram títulos com carros da marca: Ott Tänak, Sébastien Ogier, Kalle Rovanperä e Elfyn Evans. Isso mostra que o sucesso da Toyota se repetiu com diferentes campeões na atualidade.
 
 | Ott Tänak | Sébastien Ogier | Kalle Rovanperä | Elfyn Evans |
 |:---:|:---:|:---:|:---:|
@@ -144,3 +144,18 @@ A Toyota se destacou com diferentes pilotos. Entre 2017 e 2026, quatro pilotos c
 | 2019 | 2020, 2021 e 2025 | 2022 e 2023 | 2026 |
 
 Quanto às nacionalidades, a França se destacou com 19 dos 50 títulos registrados na base. Loeb e Ogier conquistaram 18 deles, com nove títulos cada. Assim, grande parte desse resultado está ligada à trajetória de apenas dois pilotos. Esses números, por si só, são insuficientes para afirmar que um piloto francês tem maior chance de ser campeão.
+
+Outrossim, os resultados permitem identificar concentração e renovação ao longo do tempo. Para avaliar quanto o carro ou a nacionalidade influenciaram a chance de conquistar um título, seriam necessárias comparações que considerassem também a experiência dos pilotos, as equipes e as condições de participação.
+
+## Ferramentas Utilizadas
+
+Excel para a base de dados; Python para análises e exportação dos gráficos estáticos apresentados neste README; GitHub para documentação e disponibilização do projeto e Linkedin para divulgação.
+
+## Conclusões individuais
+
+## Créditos e agradecimentos
+
+**Instituição:** Universidade Presbiteriana Mackenzie  
+**Orientador:** [Marcelo V. Marcondes](https://github.com/mvm-sp) 
+
+Agradeço firmemente ao professor Marcelo pelos conhecimentos compartilhados e pela orientação do projeto ao longo das aulas.
