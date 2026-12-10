@@ -45,9 +45,6 @@ Utilizei duas medidas complementares:
 ---
 Para cada ano, considerei a temporada indicada e as nove anteriores. Assim, o ponto de 1986 representa 1977–1986; o de 1987 representa 1978–1987, e assim por diante.
 
-<p align="center">
-  <img src="images/wrc_concentracao_vencedores.svg" alt="Concentração de títulos">
-</p>
 Valores menores indicam títulos divididos entre menos pilotos; valores maiores indicam maior diversidade de campeões.
 
 ### Visualização 2 — Permanência dos pilotos no top 5
