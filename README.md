@@ -1,5 +1,5 @@
 # WRC - Análise da distribuição dos títulos entre pilotos, fabricantes e nacionalidades
----
+
 O projeto utiliza uma base adaptada de um artigo da Wikipédia sobre os campeões do Campeonato Mundial de Rali (WRC). O conjunto reúne 50 registros anuais, de 1977 a 2026, com informações sobre os pilotos campeões, suas nacionalidades e os fabricantes dos carros utilizados.
 
 O objetivo é analisar como a distribuição dos títulos entre pilotos, fabricantes e nacionalidades se modificou ao longo desse período, identificando momentos de maior diversidade de campeões e de concentração das conquistas em poucos pilotos e fabricantes.
@@ -7,7 +7,7 @@ O objetivo é analisar como a distribuição dos títulos entre pilotos, fabrica
 ## Pergunta Central
 Ao longo dos anos, os títulos passaram a se concentrar em menos pilotos e fabricantes?
 
----
+
 ## Ampliação da base de dados
 O escopo inicial da base limitava a profundidade das análises. Para ampliar as possibilidades de exploração, foi realizada uma coleta complementar de dados, permitindo cruzar novas informações com os registros existentes e investigar outras questões.
 
@@ -17,14 +17,15 @@ O escopo inicial da base limitava a profundidade das análises. Para ampliar as 
 
 Os registros de 1977 e 1978 correspondem à FIA Cup for Rally Drivers, competição que antecedeu o Campeonato Mundial de Pilotos.
 
---
+
 ## Problema analítico
 
 A distribuição dos títulos permite identificar os campeões, mas não mostra, por si só, a diversidade dos pilotos presentes nas primeiras posições.
 Assim, o projeto investiga como a diversidade de campeões e a permanência dos pilotos no top 5 evoluíram ao longo do tempo. A análise também considera a representação de fabricantes e nacionalidades entre os campeões e os primeiros colocados.
 
----
+
 ## Perguntas analíticas
+
 
 **Pergunta 1 — Pilotos:** Como a diversidade de campeões evoluiu ao longo do tempo e como se comportou a permanência dos pilotos no top 5?
 
@@ -34,21 +35,27 @@ As análises que dependem da classificação geral completa consideram as 48 tem
 
 
 ## Resposta à pergunta 1 - Concentração de títulos e diversidade nas primeiras posições
----
+
 ### Metodologia
 Utilizei duas medidas complementares:
 
 - **Diversidade de campeões:** quantidade de pilotos diferentes que conquistaram títulos nas dez temporadas mais recentes. Cada piloto é contado uma única vez, mesmo que tenha vencido vários títulos.
 - **Permanência no top 5:** percentual de pilotos que terminaram entre os cinco primeiros e também estavam nesse grupo na temporada anterior.
 
-### Visualização 1 — Diversidade de campeões ao longo do tempo
----
+
+#### Visualização 1 — Diversidade de campeões ao longo do tempo
+
 Para cada ano, considerei a temporada indicada e as nove anteriores. Assim, o ponto de 1986 representa 1977–1986; o de 1987 representa 1978–1987, e assim por diante.
+
+<p align="center">
+  <img src="images/wrc_concentracao_vencedores.svg" alt="Concentração de títulos">
+</p>
 
 Valores menores indicam títulos divididos entre menos pilotos; valores maiores indicam maior diversidade de campeões.
 
-### Visualização 2 — Permanência dos pilotos no top 5
----
+
+#### Visualização 2 — Permanência dos pilotos no top 5
+
 A permanência é calculada por:
 
 $$
@@ -72,9 +79,9 @@ $$
 Isso significa que **quatro pilotos permaneceram e um entrou no grupo**. A ordem entre os cinco não altera o cálculo.
 
 <p align="center">
-  <img src="images/wrc_concentracao_vencedores.svg" alt="Concentração de títulos">
+  <img src="images/wrc_permanencia_top5.png" alt="Permanência dos top 5">
 </p>
 
 ### Interpretação conjunta
----
+
 As duas visualizações permitem investigar se a redução da diversidade de campeões coincidiu com maior permanência dos mesmos pilotos nas primeiras posições. Esses comportamentos serão comparados sem assumir que a repetição de campeões, isoladamente, representa menor equilíbrio nas disputas.
