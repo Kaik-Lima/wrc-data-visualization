@@ -86,7 +86,7 @@ Isso significa que **quatro pilotos permaneceram e um entrou no grupo**. A ordem
 
 A diversidade de campeões caiu de nove pilotos na janela de 1977–1986 para dois na janela de 2003–2012. O indicador permaneceu em dois até a janela encerrada em 2018 e voltou a subir, chegando a cinco em 2017–2026. Mesmo quando apenas dois pilotos dividiam os títulos nas janelas de dez temporadas, a composição do top 5 variava de um ano para outro. Em 2013, por exemplo, apenas dois dos cinco primeiros colocados de 2012 permaneceram no grupo.
 
-## Resposta à pergunta 2 - Fabricantes e nacionalidades entre os campeões e fabricantes no TOP 5
+## Resposta à pergunta 2 - Fabricantes X Nacionalidades entre o TOP 5
 
 ### Metodologia
 
@@ -128,3 +128,19 @@ Em 2026, o top 5 reuniu duas marcas: quatro pilotos competiram pela Toyota e um 
 A diversidade de marcas e a de nacionalidades seguiram caminhos diferentes. Da primeira para a última janela de dez temporadas, o número de marcas entre os campeões caiu de seis para três, enquanto o de nacionalidades passou de quatro para cinco. Assim, no intervalo mais recente, pilotos de mais países conquistaram títulos com carros de menos fabricantes.
 
 A classificação de 2026 mostra como essa concentração também apareceu entre os primeiros colocados: além de estar associada a sete dos dez títulos mais recentes, a Toyota esteve presente em quatro das cinco primeiras posições naquela temporada.
+
+
+## Conclusão do projeto
+
+A diversidade de pilotos voltou a crescer nas temporadas mais recentes, mas os títulos continuaram concentrados em poucas marcas.
+
+Na comparação entre o início e o fim da série, os títulos ficaram distribuídos entre menos pilotos e fabricantes. Essa mudança ocorreu em fases. Entre 1977 e 1986, nove pilotos venceram com carros de seis marcas. Entre 2007 e 2016, apenas dois pilotos e duas marcas dividiram os dez títulos. Na última janela, de 2017 a 2026, a diversidade voltou a crescer, chegando a cinco pilotos e três marcas.
+
+A Toyota se destacou com diferentes pilotos. Entre 2017 e 2026, quatro pilotos conquistaram títulos com carros da marca: Ott Tänak, Sébastien Ogier, Kalle Rovanperä e Elfyn Evans. Isso mostra que o sucesso da Toyota se repetiu com diferentes campeões.
+
+| Ott Tänak | Sébastien Ogier | Kalle Rovanperä | Elfyn Evans |
+|:---:|:---:|:---:|:---:|
+| <img src="images/ott-tanak.jpg" alt="Ott Tänak" width="160"> | <img src="images/sebastien-ogier.jpg" alt="Sébastien Ogier" width="160"> | <img src="images/kalle-rovanpera.jpg" alt="Kalle Rovanperä" width="160"> | <img src="images/elfyn-evans.jpg" alt="Elfyn Evans" width="160"> |
+| 2019 | 2020, 2021 e 2025 | 2022 e 2023 | 2026 |
+
+Quanto às nacionalidades, a França se destacou com 19 dos 50 títulos registrados na base. Loeb e Ogier conquistaram 18 deles, com nove títulos cada. Assim, grande parte desse resultado está ligada à trajetória de apenas dois pilotos. Esses números, por si só, são insuficientes para afirmar que um piloto francês tem maior chance de ser campeão.
